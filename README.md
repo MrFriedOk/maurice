@@ -55,13 +55,17 @@ For a standard install, step-by-step
 > Please don't run random scripts! I know this one works but be careful!
 - A backup of any existing Quickshell configs is created at `~/.config/quickshell.bak<timestamp>` before contents are copied over
 - The script copies the contents of the extracted folder you downloaded, so you will need to get rid of that folder as you see fit
-- This rice is built on Hyprland and does not currently set Hyprland up, please ensure you have Hyprland set up
+- A basic Hyprland config is set up by the script, you should still follow the guidelines that the [Hyprland wiki](https://wiki.hypr.land/getting-started/master-tutorial/) establishes, as system-wide configuring is *not* handled by anything in this project. If Hyprland configuration must be done, refer to the guides that the site gives, and the config file located at `~/.config/hypr/*` (asterisk indicating wildcard, just all the stuff inside the directory). The file structure follows a pattern, but it generally does not matter where you put any configs. If you want to put auto execs in `stuff/keybinds.lua` (amazing directory name, I'm sorry), it's your rice.
+- Hyprland is the biggest thing to potentially configure, but the fish shell is another. If you want fish to be your default shell outside of the kitty terminal (kitty should launch with fish if installed correctly), use the `chsh` command, but this is not a requirement at all. You can find its config at `~/.config/fish/*`.
+- Kitty's config is at, you guessed it, `~/.config/kitty/*`. You can change the theme and stuff in it, or configure fonts or whatever. Kitty is great.
 - To run Quickshell, use the `qs` command in a terminal and add the `-d` flag if you don't want ugly logs and warnings (sorry..) showing up on terminal. If you want Quickshell to run on login, put this line somewhere in your Hyprland config (using Lua, not Hyprlang),
 `hl.exec_cmd('qs')`
 - For the Hyprlang version,
 `exec-once = qs`
 ### Post-Install
 Quickshell *will* conflict with any other notification daemons (`dunst`, for example), ensure those are disabled and do not start anywhere, or they'll just occupy the notifications instead.
+## Keybinds
+The Hyprland keybinds in this rice are highly subjective, I just personally prefer them. They are also easily configured if you don't want them. 
 ## MkDocs
 MkDocs is used to display this repo's docs, simply install MkDocs and serve from this directory!
 > [!NOTE]
