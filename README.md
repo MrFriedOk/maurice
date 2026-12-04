@@ -21,7 +21,8 @@ The lock screen features a card with music and playback stuff. It also kind of r
 Global settings can be (partly) customized with the settings launcher, refer to the keybinds below to bring up the menu and select the settings icon. Right now, global booleans are the only things that are covered, just a simple toggle. It at least lets you disable potentially obnoxious elements. 
 
 ### Dev Process
-**boring dev stuff**
+**BORING DEV STUFF**
+
 It's not good. It was a fun project though, and I'm not super disappointed by it. Was I able to meet my ambitious dreams? No. That's ridiculous. It brought me closer though. I'm writing this weeks after I declared maurice "done for now", because I simply didn't want to work on it any more. Eventually my horrible code caught up to me and dev slowed down a lot, then I just assumed I had done everything I wanted to.
 
 I do remember starting very simple, you can look at the releases and see how much has changed. My philosophy too was to try to go minimal, but the specs say otherwise. I did *everything* other than try to make a "rice" that anybody could use. I mean, I'd think that it'd probably run on my e-waste laptop, but that's not really the same thing.
@@ -110,6 +111,7 @@ The lock screen's keybinds are not via Hyprland, so they are not configured the 
 MkDocs is used to display this repo's docs, simply install MkDocs and serve from this directory!
 > [!NOTE]
 > Alternatively, you can use the `site` directory, it should contain stuff to serve. From there you can serve the directory any way you want (as long as I remember to keep it up-to-date //v//).
+> Also, this isn't worth your time.
 ## LLM Use
 An LLM was used to generate some code in this repo. `/maurice/layers/bar/universal/Scramble.qml` was created by an LLM and modified by me, I did not make any of the logic. Same goes with `/maurice/layers/bar/universal/Scroll.qml` (was late to cover that one).
 The install script was also created by an LLM and modified by me. `art.sh`'s logic is also all by an LLM with modifications by me.
