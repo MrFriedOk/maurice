@@ -65,7 +65,28 @@ For a standard install, step-by-step
 ### Post-Install
 Quickshell *will* conflict with any other notification daemons (`dunst`, for example), ensure those are disabled and do not start anywhere, or they'll just occupy the notifications instead.
 ## Keybinds
-The Hyprland keybinds in this rice are highly subjective, I just personally prefer them. They are also easily configured if you don't want them. 
+The Hyprland keybinds in this rice are highly subjective, I just personally prefer them. They are also easily configured if you don't want them. Standard XF86 keybinds also exist, such as media control and brightness control.
+- Super T, open Kitty
+- Super {num}, change workspaces
+- Super Shift {num}, move workspace and follow
+- Super S, open "special" workspace (known as scratchpad in [illogical-impulse](https://github.com/end-4/dots-hyprland/) I think?)
+- Super F, fullscreen focused window
+- Super D, maximize focused window
+- Super arrow, focus in direction
+- Super Shift arrow, move window in direction
+- Super A, launch `rofi` (the launcher)
+- Super P, `hyprshot` (screenshot utility)
+- Super Shift P, `hyprpicker` (color picker utility)
+- Super L, lock screen
+- Super N, menu (4th item down is the notifications center thing. 1st item is the settings thing, which only contains part of the global settings as of now).
+- Super E, `dolphin` (you may not have this installed, or you want to use something else. There are variables up at the top of the `keybind.lua` file which should adjust the keybind).
+- Super B, `firefox`, same thing. I'm sorry, I don't know how to "detect a browser and launch it".
+- A few others that aren't really notable... like office suite or text editor (`libreoffice` and `nvim` respectively, subjective of course and not needed as keybinds).
+### Lock Screen
+- Ctrl Space, toggle play/pause
+- Ctrl H, vim-like keybind, play the previous song
+- Ctrl L, play the next song
+The lock screen's keybinds are not via Hyprland, so they are not configured the same. It'd require modifying the Quickshell config 
 ## MkDocs
 MkDocs is used to display this repo's docs, simply install MkDocs and serve from this directory!
 > [!NOTE]
