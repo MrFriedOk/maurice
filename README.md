@@ -12,15 +12,25 @@
 
 ---
 ## About
+maurice is a rice (a Quickshell config more than anything) that kind of adapts to your music. 
+
+Global colors adjust to album art (whatever MPRIS sees) via a shell script and `matugen`. 
+
+The lock screen features a card with music and playback stuff. It also kind of reacts to the beat of anything you're listening to by measuring a visualizer (`cava`) and softly flashing the gradient. It's subjective, most people probably hate it, which is fine.
+
+Global settings can be (partly) customized with the settings launcher, refer to the keybinds below to bring up the menu and select the settings icon. Right now, global booleans are the only things that are covered, just a simple toggle. It at least lets you disable potentially obnoxious elements. 
+
 ### Dev Process
 **boring dev stuff**
-It's not good. It was a fun project though, and I'm not super disappointed by it. Was I able to meet my ambitious dreams? Heck no, that's ridiculous, but it borught me closer. I'm writing this weeks after I declared maurice "done for now", because I simply didn't want to work on it any more. 
+It's not good. It was a fun project though, and I'm not super disappointed by it. Was I able to meet my ambitious dreams? No. That's ridiculous. It brought me closer though. I'm writing this weeks after I declared maurice "done for now", because I simply didn't want to work on it any more. Eventually my horrible code caught up to me and dev slowed down a lot, then I just assumed I had done everything I wanted to.
 
 I do remember starting very simple, you can look at the releases and see how much has changed. My philosophy too was to try to go minimal, but the specs say otherwise. I did *everything* other than try to make a "rice" that anybody could use. I mean, I'd think that it'd probably run on my e-waste laptop, but that's not really the same thing.
 
-Once I got the hang of Quickshell, I couldn't stop myself from just making random widgets. This is likely the very first exposure to... just *typing code* ever.
+Once I got the hang of Quickshell, I couldn't stop myself from just making random widgets. This is likely my very first exposure to... just *typing code* ever.
 
-I wanted something that would interface with my music, and thankfully Quickshell has MPRIS interfacing. I didn't stop there, I wanted the entire desktop to sync with my music. I made the lock screen visualize, I added that beat thing that kind of doesn't really work but also sort of does.
+I wanted something that would interface with my music, and thankfully Quickshell has MPRIS support. I didn't stop there, I wanted the entire desktop to sync with my music. I'd already been using `matugen` a lot, so I figured I'd use it with maurice, and the md3 colors aren't bad I suppose. I removed extra bloat that `matugen` produces by default (it's very customizable), and had it point to a config in maurice's Quickshell directory. This way no user config would be required. I made the lock screen visualize, I added that beat thing that kind of doesn't really work but also sort of does. Then, for whatever reason, I got the urge to add pawprint password indicators with different... color palettes. Don't worry, they don't correlate to any specific key at all, it's random.
+
+That's a very crude summary of how I remember developing it. Nobody's going to use this, which is why I wrote code with only myself and learning in mind. I did learn, I learned that QML and JS are weird... Quickshell is nice though. I will continue to make more Quickshell configs, and I think I found at least *a* niche in UI dev. If you can even call it that.
 ## Installing
 ### Dependencies 
 #### Prereqs
@@ -30,13 +40,12 @@ The code in this repo depends on packages/applications besides Quickshell.
   - [`hyprland`](https://hypr.land/), this is a Hyprland rice. Lua version preferable
   - `pipewire`, used for audio display/manipulation
   - `upower`, battery stuff
-  - `cava`, visualizer stuff, disabled by default
+  - `cava`, visualizer stuff
   - `matugen`, creates colors for the shell
   - `curl`, for album art cache
   - `MapleMono-NF`, bundled in the repo, see [LICENSE](maurice/quickshell/data/assets/fonts/MapleMono-NF/LICENSE.txt)
   - `fish`, shell used with kitty
   - `starship`, shell customization
-  - `nvim`, the best text editor!
   - `rofi`, the launcher used (for now)
   - `hyprpicker`, on-screen color picker
   - `hyprshot`, screen shot utility
@@ -49,6 +58,7 @@ These are listed in the code (Hyprland's `stuff/keybind.lua`) but are not necess
   - `libreoffice`
   - `dolphin`
   - `gitui`, listed in fish config but not needed
+  - `nvim`, the best text editor!
 #### Arch
 ```
 sudo pacman -S --needed hyprland brightnessctl upower cava pipewire quickshell curl matugen fish starship rofi hyprpicker hyprshot networkmanager
